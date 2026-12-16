@@ -22,7 +22,9 @@ Article: none
 
 - Build and test: `mvn clean install` (Java 17, Maven 3.9; `mise.toml`), then `python3 -I scripts/check-versions.py`.
   `install`, not `verify`: the Mule plugin resolves the BOMs from the local repository.
-- Deliver and verify: not set up yet (no release to Maven Central).
+- Deliver and verify: docs/release.md. release-please opens the release pull request, its merge makes the tag,
+  `release.yml` uploads to the Central Portal when the variable `MAVEN_CENTRAL_PUBLISH` is true, and the owner
+  presses Publish.
 
 ## Rules for this repository
 

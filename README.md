@@ -82,6 +82,10 @@ not been run with an EE runtime yet.
 The parent has none, on purpose: the pipeline deploys the version published to Exchange, so a change of a
 deployment setting needs no new application version.
 
+## Release
+
+See [docs/release.md](docs/release.md).
+
 ## Build
 
 ```bash
