@@ -49,16 +49,6 @@
     <mule-maven-plugin.version>4.9.1</mule-maven-plugin.version>
   </properties>
 
-  <repositories>
-    <repository>
-      <id>mulesoft-releases</id>
-      <url>https://repository.mulesoft.org/releases/</url>
-    </repository>
-    <repository>
-      <id>anypoint-exchange-public</id>
-      <url>https://maven.anypoint.mulesoft.com/api/v3/maven</url>
-    </repository>
-  </repositories>
   <pluginRepositories>
     <pluginRepository>
       <id>mulesoft-releases</id>

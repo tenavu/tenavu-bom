@@ -33,7 +33,8 @@ A BOM downloads nothing: your application gets only the dependencies it declares
 </dependencies>
 ```
 
-The Mule plugins run in a project that has a `mule-artifact.json`.
+The Mule plugins run in a project that has a `mule-artifact.json`. As with any Maven parent, an application
+inherits this project's `url`, `licenses`, `developers` and `scm`: declare your own if you publish it.
 
 ### As an import
 
