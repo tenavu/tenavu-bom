@@ -1,0 +1,43 @@
+# The versions the BOMs manage, one pull request a week for MuleSoft and daily for the family's own
+# connectors, which need no cooldown.
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: /
+    schedule:
+      interval: daily
+    cooldown:
+      default-days: 7
+      exclude:
+        - "com.tenavu:*"
+    commit-message:
+      prefix: fix
+    groups:
+      tenavu:
+        patterns:
+          - "com.tenavu:*"
+      mulesoft:
+        patterns:
+          - "*"
+    # The versions ignored here do not run on Mule CE 4.9.x.
+    ignore:
+      - dependency-name: "com.mulesoft.munit:*"
+        versions: ["[3.7,)"]
+      - dependency-name: "com.mulesoft.munit.tools:munit-maven-plugin"
+        versions: ["[3.7,)"]
+      - dependency-name: "org.mule.connectors:mule-file-connector"
+        versions: ["[1.5.6,)"]
+      - dependency-name: "org.mule.connectors:mule-http-connector"
+        versions: ["[1.12.0,1.12.3]"]
+      - dependency-name: "org.mule.connectors:mule-db-connector"
+        versions: ["[1.16.1,)"]
+      - dependency-name: "org.mule.connectors:mule-wsc-connector"
+        versions: ["[2.1.5,)"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: ci

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <!-- T2: an application that inherits the parent and declares no version. It is not published. -->
+  <parent>
+    <groupId>com.tenavu</groupId>
+    <artifactId>tenavu-app-parent</artifactId>
+    <version>4.9.0-SNAPSHOT</version>
+    <relativePath>../../tenavu-app-parent/pom.xml</relativePath>
+  </parent>
+  <artifactId>fixture-app</artifactId>
+  <packaging>mule-application</packaging>
+  <name>fixture-app</name>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.mule.connectors</groupId>
+      <artifactId>mule-http-connector</artifactId>
+      <classifier>mule-plugin</classifier>
+    </dependency>
+    <dependency>
+      <groupId>org.mule.connectors</groupId>
+      <artifactId>mule-sockets-connector</artifactId>
+      <classifier>mule-plugin</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.tenavu</groupId>
+      <artifactId>tenavu-logger-connector</artifactId>
+      <classifier>mule-plugin</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.tenavu</groupId>
+      <artifactId>tenavu-errors-connector</artifactId>
+      <classifier>mule-plugin</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.tenavu</groupId>
+      <artifactId>tenavu-audit-connector</artifactId>
+      <classifier>mule-plugin</classifier>
+    </dependency>
+    <dependency>
+      <groupId>com.tenavu</groupId>
+      <artifactId>tenavu-circuit-breaker-connector</artifactId>
+      <classifier>mule-plugin</classifier>
+    </dependency>
+  </dependencies>
+</project>
