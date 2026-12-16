@@ -1,13 +1,14 @@
 # Release
 
 How a version of `tenavu-bom`, `tenavu-platform-bom` and `tenavu-app-parent` reaches Maven Central. The three
-share one version; the line `4.9.x` follows the Mule runtime.
+share one semantic version. The runtime is not in the number: it is the property `app.runtime`. `1.x` is for Mule
+4.9 LTS; the next runtime LTS starts a new major.
 
 ## The flow
 
 1. Commits to `main` follow Conventional Commits. `main` keeps the next version as `X.Y.Z-SNAPSHOT`; nobody
-   edits it by hand. Every release moves the patch (`always-bump-patch`): a minor would name another runtime.
-   The first one is 4.9.0 (`initial-version`).
+   edits it by hand. `fix:` moves the patch, `feat:` the minor, a breaking change the major. The first one is
+   1.0.0 (`initial-version`).
 2. release-please keeps one release pull request open. Check in it that `tenavu-bom.version`, in
    `tenavu-platform-bom/pom.xml`, and the parent's version in `tenavu-app-parent/pom.xml` are the version being
    released.

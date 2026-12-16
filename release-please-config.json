@@ -5,8 +5,7 @@
       "release-type": "maven",
       "include-component-in-tag": false,
       "changelog-path": "CHANGELOG.md",
-      "versioning": "always-bump-patch",
-      "initial-version": "4.9.0",
+      "initial-version": "1.0.0",
       "extra-files": [{ "type": "generic", "path": "tenavu-platform-bom/pom.xml" }]
     }
   }

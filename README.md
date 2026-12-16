@@ -21,7 +21,7 @@ A BOM downloads nothing: your application gets only the dependencies it declares
 <parent>
   <groupId>com.tenavu</groupId>
   <artifactId>tenavu-app-parent</artifactId>
-  <version>4.9.0</version>
+  <version>1.0.0</version>
 </parent>
 
 <dependencies>
@@ -44,7 +44,7 @@ inherits this project's `url`, `licenses`, `developers` and `scm`: declare your 
     <dependency>
       <groupId>com.tenavu</groupId>
       <artifactId>tenavu-platform-bom</artifactId>
-      <version>4.9.0</version>
+      <version>1.0.0</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>

@@ -5,12 +5,12 @@
   <parent>
     <groupId>com.tenavu</groupId>
     <artifactId>tenavu-platform-bom</artifactId>
-    <version>4.9.0</version><!-- x-release-please-version -->
+    <version>1.0.0-SNAPSHOT</version><!-- x-release-please-version -->
     <relativePath>../tenavu-platform-bom/pom.xml</relativePath>
   </parent>
 
   <artifactId>tenavu-app-parent</artifactId>
-  <version>4.9.0</version>
+  <version>1.0.0-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <name>tenavu application parent</name>
