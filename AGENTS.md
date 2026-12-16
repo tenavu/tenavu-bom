@@ -32,7 +32,8 @@ Article: none
   or enterprise artifact. `.mvn/settings.xml` stays without servers.
 - Nothing that exists only in the EE repository is managed. A connector that needs an EE runtime or licence is
   managed when its POM is public; this repository never downloads or runs it.
-- The three modules share one version, one line per Mule LTS runtime (`4.9.x`). The connectors keep their own.
+- The three modules share one semantic version of their own. `1.x` is for Mule 4.9 LTS (`app.runtime`); the next
+  runtime LTS starts `2.0.0`. The connectors keep their own versions.
 - A version in an imported BOM is a literal or a property of that BOM, never `${project.version}`: an
   application inherits it and would resolve its own version.
 - No name of the repository or of an artifact uses the Mule or MuleSoft marks.
