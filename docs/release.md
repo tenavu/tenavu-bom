@@ -7,19 +7,21 @@ share one version; the line `4.9.x` follows the Mule runtime.
 
 1. Commits to `main` follow Conventional Commits. `main` keeps the next version as `X.Y.Z-SNAPSHOT`; nobody
    edits it by hand. Every release moves the patch (`always-bump-patch`): a minor would name another runtime.
-   The first one is forced with a `Release-As: 4.9.0` line as the last paragraph of a squash message.
+   The first one is 4.9.0 (`initial-version`).
 2. release-please keeps one release pull request open. Check in it that `tenavu-bom.version`, in
-   `tenavu-platform-bom/pom.xml`, is the version being released.
+   `tenavu-platform-bom/pom.xml`, and the parent's version in `tenavu-app-parent/pom.xml` are the version being
+   released.
 3. Merging it makes the tag `vX.Y.Z` and the GitHub release. The tag starts `release.yml`:
    - `gate`: the tag is the version of the three POMs and of `tenavu-bom.version`, is on `main`, and the checks
      required on `main` are green on that commit;
    - `publish`: in the environment `maven-central` (its reviewer approves), signs and uploads, and waits until
      the Central Portal reports the bundle valid. The owner then opens
-     [Deployments](https://central.sonatype.com/publishing/deployments) and presses Publish, or Drop.
+     [Deployments](https://central.sonatype.com/publishing/deployments) and presses Publish, or Drop. After a Drop, running the workflow again uploads the same commit; a fix needs a new
+     version, because the tag does not move.
 
 A version on Maven Central cannot be removed or replaced. A mistake is fixed by a new version.
 
-Locally, `mvn clean verify -Ptenavu-release -Dgpg.skip` checks that the release profile builds. Do not run
+Locally, `mvn clean verify -Ptenavu-release -Dgpg.skip -pl tenavu-bom,tenavu-platform-bom,tenavu-app-parent` checks that the release profile builds. Do not run
 `deploy` locally.
 
 ## One-time setup (owner)

@@ -5,7 +5,7 @@
   <parent>
     <groupId>com.tenavu</groupId>
     <artifactId>tenavu-platform-bom</artifactId>
-    <version>4.9.0-SNAPSHOT</version>
+    <version>4.9.0-SNAPSHOT</version><!-- x-release-please-version -->
     <relativePath>../tenavu-platform-bom/pom.xml</relativePath>
   </parent>
 
