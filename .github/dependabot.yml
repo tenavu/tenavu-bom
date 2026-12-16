@@ -21,6 +21,8 @@ updates:
           - "*"
     # The versions ignored here do not run on Mule CE 4.9.x.
     ignore:
+      # Built and released here.
+      - dependency-name: "com.tenavu:tenavu-bom"
       - dependency-name: "com.mulesoft.munit:*"
         versions: ["[3.7,)"]
       - dependency-name: "com.mulesoft.munit.tools:munit-maven-plugin"
