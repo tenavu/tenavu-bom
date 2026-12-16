@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>com.tenavu</groupId>
+    <artifactId>tenavu-platform-bom</artifactId>
+    <version>4.9.0-SNAPSHOT</version>
+    <relativePath>../tenavu-platform-bom/pom.xml</relativePath>
+  </parent>
+
+  <artifactId>tenavu-app-parent</artifactId>
+  <version>4.9.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+
+  <name>tenavu application parent</name>
+  <description>Parent POM of Mule 4.9 applications: versions, plugins, public repositories and MUnit</description>
+  <url>https://github.com/tenavu/tenavu-bom</url>
+
+  <licenses>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Bruno Souza</name>
+      <url>https://github.com/brunosouzas</url>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/tenavu/tenavu-bom.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/tenavu/tenavu-bom.git</developerConnection>
+    <url>https://github.com/tenavu/tenavu-bom</url>
+  </scm>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+    <!-- The runtime MUnit starts. The runtime of a deployment is the pipeline's to choose. -->
+    <app.runtime>4.9.1</app.runtime>
+    <!-- CE by default. A company with Mule EE sets MULE_EE and mule.coverage true in its own parent,
+         declares the EE repository there, and keeps its credential in settings.xml. -->
+    <mule.product>MULE_CE</mule.product>
+    <mule.coverage>false</mule.coverage>
+    <mule.coverage.minimum>80</mule.coverage.minimum>
+    <mule-maven-plugin.version>4.9.1</mule-maven-plugin.version>
+  </properties>
+
+  <pluginRepositories>
+    <pluginRepository>
+      <id>mulesoft-releases</id>
+      <url>https://repository.mulesoft.org/releases/</url>
+    </pluginRepository>
+  </pluginRepositories>
+
+  <build>
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-clean-plugin</artifactId>
+          <version>3.5.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-resources-plugin</artifactId>
+          <version>3.5.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-compiler-plugin</artifactId>
+          <version>3.15.0</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-install-plugin</artifactId>
+          <version>3.1.4</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-deploy-plugin</artifactId>
+          <version>3.1.4</version>
+        </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-enforcer-plugin</artifactId>
+          <version>3.6.3</version>
+          <executions>
+            <execution>
+              <id>enforce-maven</id>
+              <goals>
+                <goal>enforce</goal>
+              </goals>
+              <configuration>
+                <rules>
+                  <requireMavenVersion>
+                    <version>[3.9,3.10)</version>
+                    <message>Maven 3.9 is required: the Mule Maven Plugin does not run on 3.10.</message>
+                  </requireMavenVersion>
+                </rules>
+              </configuration>
+            </execution>
+          </executions>
+        </plugin>
+        <plugin>
+          <groupId>org.mule.tools.maven</groupId>
+          <artifactId>mule-maven-plugin</artifactId>
+          <version>${mule-maven-plugin.version}</version>
+          <extensions>true</extensions>
+        </plugin>
+        <plugin>
+          <groupId>com.mulesoft.munit.tools</groupId>
+          <artifactId>munit-maven-plugin</artifactId>
+          <version>${munit.version}</version>
+          <executions>
+            <execution>
+              <id>test</id>
+              <phase>test</phase>
+              <goals>
+                <goal>test</goal>
+                <goal>coverage-report</goal>
+              </goals>
+            </execution>
+          </executions>
+          <configuration>
+            <runtimeVersion>${app.runtime}</runtimeVersion>
+            <runtimeProduct>${mule.product}</runtimeProduct>
+            <coverage>
+              <runCoverage>${mule.coverage}</runCoverage>
+              <failBuild>${mule.coverage}</failBuild>
+              <requiredApplicationCoverage>${mule.coverage.minimum}</requiredApplicationCoverage>
+              <formats>
+                <format>console</format>
+                <format>html</format>
+              </formats>
+            </coverage>
+          </configuration>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-enforcer-plugin</artifactId>
+      </plugin>
+    </plugins>
+  </build>
+
+  <profiles>
+    <!-- Only a Mule application has a mule-artifact.json: this POM and a company parent build without the Mule plugins. -->
+    <profile>
+      <id>mule-application</id>
+      <activation>
+        <file>
+          <exists>${basedir}/mule-artifact.json</exists>
+        </file>
+      </activation>
+      <build>
+      <plugins>
+        <plugin>
+          <groupId>org.mule.tools.maven</groupId>
+          <artifactId>mule-maven-plugin</artifactId>
+        </plugin>
+        <plugin>
+          <groupId>com.mulesoft.munit.tools</groupId>
+          <artifactId>munit-maven-plugin</artifactId>
+        </plugin>
+      </plugins>
+      </build>
+    </profile>
+  </profiles>
+</project>
