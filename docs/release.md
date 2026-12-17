@@ -25,6 +25,51 @@ A version on Maven Central cannot be removed or replaced. A mistake is fixed by 
 Locally, `mvn clean verify -Ptenavu-release -Dgpg.skip -pl tenavu-bom,tenavu-platform-bom,tenavu-app-parent` checks that the release profile builds. Do not run
 `deploy` locally.
 
+## Maven Central publishing limits
+
+Source: [Maven Central publishing limits](https://central.sonatype.org/publish/maven-central-publishing-limits/),
+read 2026-12-17. The page is the authority; check it before relying on a number here.
+
+- Three monthly metrics, per organization (all its namespaces): file count, release size and release count. A
+  release counts every file: POMs, signatures, checksums, sources and javadoc.
+- The limits are hard thresholds on the calendar month; each month starts fresh. The page does not publish the
+  thresholds: the Usage Center of the Central Portal is the source of truth and shows warnings before
+  enforcement.
+- Going over starts a 30-day grace period. If it ends still over the limit, a release that would stay over is
+  refused (only for that metric and scope); what is already published stays. Two months in a row under the
+  limits reset the grace period.
+- The page states no per-deployment, per-file or per-namespace cap and no publishing rate limit.
+- A higher limit or a longer grace period is asked by email to central-support@sonatype.com before the release
+  that would cross it (namespace, organization, project, publishing pattern, why).
+- Commercial artifacts need a paid Publisher Pro subscription from 2026-10-01, whatever the volume. If
+  Sonatype classes one of these artifacts as commercial, the exemption is asked at the same address.
+
+For this repository: a release is three small POMs, so volume is low. Cancelled or dropped uploads are not a
+release, but do not retry uploads in a loop.
+
+## First release only
+
+release-please labels the first release pull request `autorelease: snapshot` instead of `autorelease: pending`,
+so merging it makes no tag. Before the merge, check the label and, if it is `snapshot`, replace it with
+`autorelease: pending`. If it was already merged, relabel the merged pull request and re-run the failed
+`release-please` run of the merge commit: it then makes the tag and the release. The pull request
+`release X.Y.(Z+1)-SNAPSHOT` that follows is the normal next-development bump.
+
+## Forcing a version
+
+`Release-As: X.Y.Z` forces the next version, but release-please reads it only as a footer of the commit message:
+the last lines, one `Key: value` per line, with no other paragraph after them. A pull request description ends with
+the attribution line of the tool that wrote it, which makes `Release-As` an ordinary paragraph and release-please
+ignores it (it did on 1.1.0, which came out as 1.0.1). Put it in the squash message, in the footer block:
+
+```text
+Part of SW-444
+Release-As: 1.1.0
+Co-Authored-By: ...
+```
+
+Check the version in the release pull request title before merging it.
+
 ## One-time setup (owner)
 
 The namespace `com.tenavu`, the Central token, the signing key and the App `tenavu-logger-release` are the
