@@ -4,6 +4,26 @@ How a version of `tenavu-bom`, `tenavu-platform-bom` and `tenavu-app-parent` rea
 share one semantic version. The runtime is not in the number: it is the property `app.runtime`. `1.x` is for Mule
 4.9 LTS; the next runtime LTS starts a new major.
 
+## Before a release
+
+A version on Maven Central cannot be changed, and every release uses a slot of the monthly limit of the whole
+organization (see "Maven Central publishing limits"). So everything that can be proved without publishing is proved
+first; the registry is an archive, not a test environment. The process for any open source package of ours is in
+the owner's vault, "Publicar um pacote open source"; for this repository:
+
+1. **Design first.** The names a consumer writes (coordinates, properties) are seen in a diff by the approver
+   before there is a version.
+2. **Install the candidate, do not publish it.** `mvn -s <public settings> clean install` puts the three POMs in
+   the local repository (a Nexus or a SNAPSHOT does the same for a team).
+3. **Real consumers against it.** `tenavu-examples` (its MUnit tests, on Mule CE) and an application that takes the
+   parent only by its coordinates, with an empty `settings.xml` and an empty local repository.
+4. **CI builds a version that is on no repository.** `scripts/check-snapshot-build.py` does it: a parent found only
+   because its version is on Maven Central fails there.
+5. **Release only with 1 to 4 green.** Fixes pile up on `main` and the release pull request is merged on purpose;
+   `ci:`, `docs:`, `build:` and `chore:` commits make no release. Before merging it, read what else is pending and
+   could go in the same version.
+6. **After the release,** the consumers move to the published version in a commit that makes no release.
+
 ## The flow
 
 1. Commits to `main` follow Conventional Commits. `main` keeps the next version as `X.Y.Z-SNAPSHOT`; nobody
