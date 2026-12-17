@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/tenavu/tenavu-bom/compare/v1.1.0...v1.1.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* mule.product is MULE for Mule CE ([#15](https://github.com/tenavu/tenavu-bom/issues/15)) ([5b8a62a](https://github.com/tenavu/tenavu-bom/commit/5b8a62ac926754ca05b606f9763ff89d533895fe))
+
 ## [1.1.0](https://github.com/tenavu/tenavu-bom/compare/v1.0.0...v1.1.0) (2026-12-17)
 
 
