@@ -33,48 +33,48 @@
     <!-- A literal, not project.version: an application inherits it. -->
     <tenavu.bom.version>1.0.1-SNAPSHOT</tenavu.bom.version><!-- x-release-please-version -->
     <munit.version>3.6.3</munit.version>
-    <mule.http.connector.version>1.11.3</mule.http.connector.version>
-    <mule.sockets.connector.version>1.2.7</mule.sockets.connector.version>
+    <mule.http.connector.version>1.13.0</mule.http.connector.version>
+    <mule.sockets.connector.version>1.2.11</mule.sockets.connector.version>
     <mule.db.connector.version>1.16.0</mule.db.connector.version>
     <mule.file.connector.version>1.5.5</mule.file.connector.version>
-    <mule.ftp.connector.version>2.0.4</mule.ftp.connector.version>
-    <mule.sftp.connector.version>2.7.1</mule.sftp.connector.version>
+    <mule.ftp.connector.version>3.0.1</mule.ftp.connector.version>
+    <mule.sftp.connector.version>2.8.0</mule.sftp.connector.version>
     <mule.email.connector.version>1.8.0</mule.email.connector.version>
-    <mule.jms.connector.version>1.10.3</mule.jms.connector.version>
-    <mule.vm.connector.version>2.0.1</mule.vm.connector.version>
-    <mule.objectstore.connector.version>1.3.0</mule.objectstore.connector.version>
+    <mule.jms.connector.version>2.0.4</mule.jms.connector.version>
+    <mule.vm.connector.version>2.0.5</mule.vm.connector.version>
+    <mule.objectstore.connector.version>1.3.5</mule.objectstore.connector.version>
     <mule.wsc.connector.version>2.1.4</mule.wsc.connector.version>
-    <anypoint.mq.connector.version>4.0.16</anypoint.mq.connector.version>
-    <mule.salesforce.connector.version>11.4.0</mule.salesforce.connector.version>
-    <mule.salesforce.composite.connector.version>3.0.0</mule.salesforce.composite.connector.version>
-    <mule4.salesforce.pubsub.connector.version>1.3.0</mule4.salesforce.pubsub.connector.version>
-    <mule.sap.connector.version>5.9.13</mule.sap.connector.version>
-    <mule.servicenow.connector.version>6.18.2</mule.servicenow.connector.version>
-    <mule.workday.connector.version>16.7.0</mule.workday.connector.version>
-    <mule.netsuite.connector.version>12.0.0</mule.netsuite.connector.version>
-    <mule.kafka.connector.version>4.13.1</mule.kafka.connector.version>
-    <mule.ibm.mq.connector.version>1.8.3</mule.ibm.mq.connector.version>
-    <mule.amqp.connector.version>1.9.0</mule.amqp.connector.version>
-    <mule.amazon.s3.connector.version>8.0.2</mule.amazon.s3.connector.version>
-    <mule.amazon.sqs.connector.version>5.12.5</mule.amazon.sqs.connector.version>
-    <mule.amazon.sns.connector.version>4.8.1</mule.amazon.sns.connector.version>
-    <mule.azure.service.bus.connector.version>3.6.1</mule.azure.service.bus.connector.version>
-    <mule.mongodb.connector.version>6.3.12</mule.mongodb.connector.version>
-    <mule.redis.connector.version>5.6.0</mule.redis.connector.version>
-    <mule.sharepoint.connector.version>3.8.2</mule.sharepoint.connector.version>
-    <mule.ldap.connector.version>3.6.1</mule.ldap.connector.version>
-    <mule.apikit.module.version>1.13.7</mule.apikit.module.version>
-    <mule.validation.module.version>2.0.9</mule.validation.module.version>
-    <mule.json.module.version>2.5.5</mule.json.module.version>
-    <mule.xml.module.version>1.4.3</mule.xml.module.version>
-    <mule.java.module.version>2.0.4</mule.java.module.version>
-    <mule.scripting.module.version>2.1.1</mule.scripting.module.version>
-    <mule.compression.module.version>2.2.7</mule.compression.module.version>
-    <mule.aggregators.module.version>1.1.4</mule.aggregators.module.version>
-    <mule.oauth.module.version>1.1.27</mule.oauth.module.version>
-    <mule.tracing.module.version>1.2.1</mule.tracing.module.version>
-    <mule.secure.configuration.property.module.version>1.3.0</mule.secure.configuration.property.module.version>
-    <mule.cryptography.module.version>2.1.2</mule.cryptography.module.version>
+    <anypoint.mq.connector.version>4.0.25</anypoint.mq.connector.version>
+    <mule.salesforce.connector.version>12.1.2</mule.salesforce.connector.version>
+    <mule.salesforce.composite.connector.version>3.2.0</mule.salesforce.composite.connector.version>
+    <mule4.salesforce.pubsub.connector.version>1.5.1</mule4.salesforce.pubsub.connector.version>
+    <mule.sap.connector.version>5.9.14</mule.sap.connector.version>
+    <mule.servicenow.connector.version>7.0.0</mule.servicenow.connector.version>
+    <mule.workday.connector.version>17.0.0</mule.workday.connector.version>
+    <mule.netsuite.connector.version>13.0.0</mule.netsuite.connector.version>
+    <mule.kafka.connector.version>5.0.0</mule.kafka.connector.version>
+    <mule.ibm.mq.connector.version>3.0.0</mule.ibm.mq.connector.version>
+    <mule.amqp.connector.version>1.9.8</mule.amqp.connector.version>
+    <mule.amazon.s3.connector.version>8.0.11</mule.amazon.s3.connector.version>
+    <mule.amazon.sqs.connector.version>5.12.14</mule.amazon.sqs.connector.version>
+    <mule.amazon.sns.connector.version>4.8.7</mule.amazon.sns.connector.version>
+    <mule.azure.service.bus.connector.version>3.8.3</mule.azure.service.bus.connector.version>
+    <mule.mongodb.connector.version>6.4.5</mule.mongodb.connector.version>
+    <mule.redis.connector.version>5.8.2</mule.redis.connector.version>
+    <mule.sharepoint.connector.version>3.10.1</mule.sharepoint.connector.version>
+    <mule.ldap.connector.version>3.7.5</mule.ldap.connector.version>
+    <mule.apikit.module.version>1.13.8</mule.apikit.module.version>
+    <mule.validation.module.version>2.0.14</mule.validation.module.version>
+    <mule.json.module.version>2.5.12</mule.json.module.version>
+    <mule.xml.module.version>1.4.10</mule.xml.module.version>
+    <mule.java.module.version>2.0.10</mule.java.module.version>
+    <mule.scripting.module.version>2.1.4</mule.scripting.module.version>
+    <mule.compression.module.version>2.2.10</mule.compression.module.version>
+    <mule.aggregators.module.version>1.1.7</mule.aggregators.module.version>
+    <mule.oauth.module.version>1.1.32</mule.oauth.module.version>
+    <mule.tracing.module.version>1.3.0</mule.tracing.module.version>
+    <mule.secure.configuration.property.module.version>1.4.1</mule.secure.configuration.property.module.version>
+    <mule.cryptography.module.version>2.2.3</mule.cryptography.module.version>
   </properties>
 
   <!-- Here, not in the application parent: the versions above are looked up in them (Dependabot too), and the
