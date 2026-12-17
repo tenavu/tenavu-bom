@@ -61,7 +61,7 @@ An import brings versions only: the repositories and plugins are yours to declar
 
 ## Mule EE
 
-The parent builds on Mule CE (`mule.product=MULE_CE`, coverage off), from public repositories. The list of
+The parent builds on Mule CE (`mule.product=MULE`, coverage off; MUnit's names are `MULE` for CE and `MULE_EE` for EE), from public repositories. The list of
 managed connectors includes some that need an EE runtime or licence to run.
 
 A company with Mule EE sets, in its own parent:
