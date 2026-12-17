@@ -43,9 +43,10 @@
     <maven.compiler.release>17</maven.compiler.release>
     <!-- The runtime MUnit starts. The runtime of a deployment is the pipeline's to choose. -->
     <app.runtime>4.9.1</app.runtime>
-    <!-- CE by default. A company with Mule EE sets MULE_EE and mule.coverage true in its own parent,
+    <!-- MUnit names Mule CE MULE and Mule EE MULE_EE; any other value, MULE_CE included, makes it look for the EE
+         runtime. CE by default. A company with Mule EE sets MULE_EE and mule.coverage true in its own parent,
          declares the EE repository there, and keeps its credential in settings.xml. -->
-    <mule.product>MULE_CE</mule.product>
+    <mule.product>MULE</mule.product>
     <mule.coverage>false</mule.coverage>
     <mule.coverage.minimum>80</mule.coverage.minimum>
     <mule.maven.plugin.version>4.9.1</mule.maven.plugin.version>
