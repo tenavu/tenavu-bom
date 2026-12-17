@@ -5,7 +5,7 @@
   <!-- Builds the modules together. It is not published. -->
   <groupId>com.tenavu</groupId>
   <artifactId>tenavu-bom-reactor</artifactId>
-  <version>1.1.1</version>
+  <version>1.1.2-SNAPSHOT</version>
   <packaging>pom</packaging>
   <name>tenavu-bom reactor</name>
 
