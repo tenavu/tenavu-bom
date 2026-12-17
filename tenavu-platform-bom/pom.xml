@@ -4,7 +4,7 @@
 
   <groupId>com.tenavu</groupId>
   <artifactId>tenavu-platform-bom</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <name>tenavu platform BOM</name>
@@ -31,7 +31,7 @@
 
   <properties>
     <!-- A literal, not project.version: an application inherits it. -->
-    <tenavu.bom.version>1.0.0</tenavu.bom.version><!-- x-release-please-version -->
+    <tenavu.bom.version>1.0.1-SNAPSHOT</tenavu.bom.version><!-- x-release-please-version -->
     <munit.version>3.6.3</munit.version>
     <mule.http.connector.version>1.11.3</mule.http.connector.version>
     <mule.sockets.connector.version>1.2.7</mule.sockets.connector.version>
