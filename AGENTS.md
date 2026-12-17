@@ -20,7 +20,7 @@ Approver: brunosouzas
 Docs: README.md, AGENTS.md; external: `tenavu/site` (brunosouzas), brain vault 10-personal/projects/mulesoft/tenavu/
 Article: none
 
-- Build and test: `mvn clean install` (Java 17, Maven 3.9; `mise.toml`), then `python3 -I scripts/check-versions.py`.
+- Build and test: `mvn clean install` (Java 17, Maven 3.9; `mise.toml`), then `python3 -I scripts/check-versions.py` (retries on a Maven Central 429) and `python3 -I scripts/check-snapshot-build.py` (builds the reactor at a version nobody published, so a parent found only on Maven Central, not by its sibling path, fails; Maven options in `MAVEN_ARGS`).
   `install`, not `verify`: the Mule plugin resolves the BOMs from the local repository.
 - Deliver and verify: docs/release.md. release-please opens the release pull request, its merge makes the tag,
   `release.yml` uploads to the Central Portal when the variable `MAVEN_CENTRAL_PUBLISH` is true, and the owner
