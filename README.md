@@ -3,7 +3,10 @@
 Maven BOMs and a parent POM for Mule 4.9 applications on CloudHub, part of the [tenavu](https://github.com/tenavu)
 family.
 
-**Not on Maven Central yet.** The coordinates below are those of the first release.
+On Maven Central: [tenavu-app-parent](https://central.sonatype.com/artifact/com.tenavu/tenavu-app-parent),
+[tenavu-platform-bom](https://central.sonatype.com/artifact/com.tenavu/tenavu-platform-bom) and
+[tenavu-bom](https://central.sonatype.com/artifact/com.tenavu/tenavu-bom). How to use them is at
+[tenavu.com/bom](https://tenavu.com/bom/).
 
 ## Which one to use
 
@@ -21,7 +24,7 @@ A BOM downloads nothing: your application gets only the dependencies it declares
 <parent>
   <groupId>com.tenavu</groupId>
   <artifactId>tenavu-app-parent</artifactId>
-  <version>1.0.0</version>
+  <version>1.1.1</version>
 </parent>
 
 <dependencies>
@@ -44,7 +47,7 @@ inherits this project's `url`, `licenses`, `developers` and `scm`: declare your 
     <dependency>
       <groupId>com.tenavu</groupId>
       <artifactId>tenavu-platform-bom</artifactId>
-      <version>1.0.0</version>
+      <version>1.1.1</version>
       <type>pom</type>
       <scope>import</scope>
     </dependency>
