@@ -56,7 +56,7 @@ An import brings versions only: the repositories and plugins are yours to declar
 
 ## Another version
 
-- A MuleSoft version, when you inherit the parent: set its property, such as `mule-http-connector.version`.
+- A MuleSoft version, when you inherit the parent: set its property, such as `mule.http.connector.version`.
 - A tenavu connector, or any version when you import: declare `<version>` on the dependency.
 
 ## Mule EE

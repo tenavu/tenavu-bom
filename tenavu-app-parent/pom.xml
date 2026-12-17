@@ -5,12 +5,14 @@
   <parent>
     <groupId>com.tenavu</groupId>
     <artifactId>tenavu-platform-bom</artifactId>
-    <version>1.0.0</version><!-- x-release-please-version -->
+    <version>1.0.1-SNAPSHOT</version><!-- x-release-please-version -->
+    <!-- Maven 3.9 finds a parent of this reactor only by this path (a version not yet on Maven Central, such as
+         a SNAPSHOT, is found nowhere else). A consumer's build resolves the parent by its coordinates and ignores it. -->
     <relativePath>../tenavu-platform-bom/pom.xml</relativePath>
   </parent>
 
   <artifactId>tenavu-app-parent</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
 
   <name>tenavu application parent</name>
@@ -46,7 +48,7 @@
     <mule.product>MULE_CE</mule.product>
     <mule.coverage>false</mule.coverage>
     <mule.coverage.minimum>80</mule.coverage.minimum>
-    <mule-maven-plugin.version>4.9.1</mule-maven-plugin.version>
+    <mule.maven.plugin.version>4.9.1</mule.maven.plugin.version>
   </properties>
 
   <pluginRepositories>
@@ -108,7 +110,7 @@
         <plugin>
           <groupId>org.mule.tools.maven</groupId>
           <artifactId>mule-maven-plugin</artifactId>
-          <version>${mule-maven-plugin.version}</version>
+          <version>${mule.maven.plugin.version}</version>
           <extensions>true</extensions>
         </plugin>
         <plugin>

@@ -9,11 +9,11 @@ share one semantic version. The runtime is not in the number: it is the property
 1. Commits to `main` follow Conventional Commits. `main` keeps the next version as `X.Y.Z-SNAPSHOT`; nobody
    edits it by hand. `fix:` moves the patch, `feat:` the minor, a breaking change the major. The first one is
    1.0.0 (`initial-version`).
-2. release-please keeps one release pull request open. Check in it that `tenavu-bom.version`, in
+2. release-please keeps one release pull request open. Check in it that `tenavu.bom.version`, in
    `tenavu-platform-bom/pom.xml`, and the parent's version in `tenavu-app-parent/pom.xml` are the version being
    released.
 3. Merging it makes the tag `vX.Y.Z` and the GitHub release. The tag starts `release.yml`:
-   - `gate`: the tag is the version of the three POMs and of `tenavu-bom.version`, is on `main`, and the checks
+   - `gate`: the tag is the version of the three POMs and of `tenavu.bom.version`, is on `main`, and the checks
      required on `main` are green on that commit;
    - `publish`: in the environment `maven-central` (its reviewer approves), signs and uploads, and waits until
      the Central Portal reports the bundle valid. The owner then opens
