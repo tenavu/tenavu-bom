@@ -5,14 +5,14 @@
   <parent>
     <groupId>com.tenavu</groupId>
     <artifactId>tenavu-platform-bom</artifactId>
-    <version>1.1.1-SNAPSHOT</version><!-- x-release-please-version -->
+    <version>1.1.1</version><!-- x-release-please-version -->
     <!-- Maven 3.9 finds a parent of this reactor only by this path (a version not yet on Maven Central, such as
          a SNAPSHOT, is found nowhere else). A consumer's build resolves the parent by its coordinates and ignores it. -->
     <relativePath>../tenavu-platform-bom/pom.xml</relativePath>
   </parent>
 
   <artifactId>tenavu-app-parent</artifactId>
-  <version>1.1.1-SNAPSHOT</version>
+  <version>1.1.1</version>
   <packaging>pom</packaging>
 
   <name>tenavu application parent</name>
