@@ -7,7 +7,7 @@
     <groupId>com.tenavu</groupId>
     <artifactId>tenavu-app-parent</artifactId>
     <version>1.0.0</version>
-    <relativePath>../../tenavu-app-parent/pom.xml</relativePath>
+    <relativePath/>
   </parent>
   <artifactId>fixture-app</artifactId>
   <packaging>mule-application</packaging>
