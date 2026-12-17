@@ -55,6 +55,21 @@ so merging it makes no tag. Before the merge, check the label and, if it is `sna
 `release-please` run of the merge commit: it then makes the tag and the release. The pull request
 `release X.Y.(Z+1)-SNAPSHOT` that follows is the normal next-development bump.
 
+## Forcing a version
+
+`Release-As: X.Y.Z` forces the next version, but release-please reads it only as a footer of the commit message:
+the last lines, one `Key: value` per line, with no other paragraph after them. A pull request description ends with
+the attribution line of the tool that wrote it, which makes `Release-As` an ordinary paragraph and release-please
+ignores it (it did on 1.1.0, which came out as 1.0.1). Put it in the squash message, in the footer block:
+
+```text
+Part of SW-444
+Release-As: 1.1.0
+Co-Authored-By: ...
+```
+
+Check the version in the release pull request title before merging it.
+
 ## One-time setup (owner)
 
 The namespace `com.tenavu`, the Central token, the signing key and the App `tenavu-logger-release` are the
