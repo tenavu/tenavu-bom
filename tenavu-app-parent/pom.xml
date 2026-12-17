@@ -6,7 +6,7 @@
     <groupId>com.tenavu</groupId>
     <artifactId>tenavu-platform-bom</artifactId>
     <version>1.0.0</version><!-- x-release-please-version -->
-    <relativePath>../tenavu-platform-bom/pom.xml</relativePath>
+    <relativePath/>
   </parent>
 
   <artifactId>tenavu-app-parent</artifactId>
@@ -46,7 +46,7 @@
     <mule.product>MULE_CE</mule.product>
     <mule.coverage>false</mule.coverage>
     <mule.coverage.minimum>80</mule.coverage.minimum>
-    <mule-maven-plugin.version>4.9.1</mule-maven-plugin.version>
+    <mule.maven.plugin.version>4.9.1</mule.maven.plugin.version>
   </properties>
 
   <pluginRepositories>
@@ -108,7 +108,7 @@
         <plugin>
           <groupId>org.mule.tools.maven</groupId>
           <artifactId>mule-maven-plugin</artifactId>
-          <version>${mule-maven-plugin.version}</version>
+          <version>${mule.maven.plugin.version}</version>
           <extensions>true</extensions>
         </plugin>
         <plugin>

@@ -30,10 +30,10 @@
   </scm>
 
   <properties>
-    <tenavu-logger.version>1.0.0</tenavu-logger.version>
-    <tenavu-errors.version>1.0.0</tenavu-errors.version>
-    <tenavu-audit.version>1.0.0</tenavu-audit.version>
-    <tenavu-circuit-breaker.version>2.1.1</tenavu-circuit-breaker.version>
+    <tenavu.logger.version>1.0.0</tenavu.logger.version>
+    <tenavu.errors.version>1.0.0</tenavu.errors.version>
+    <tenavu.audit.version>1.0.0</tenavu.audit.version>
+    <tenavu.circuit.breaker.version>2.1.1</tenavu.circuit.breaker.version>
   </properties>
 
   <dependencyManagement>
@@ -41,25 +41,25 @@
       <dependency>
         <groupId>com.tenavu</groupId>
         <artifactId>tenavu-logger-connector</artifactId>
-        <version>${tenavu-logger.version}</version>
+        <version>${tenavu.logger.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.tenavu</groupId>
         <artifactId>tenavu-errors-connector</artifactId>
-        <version>${tenavu-errors.version}</version>
+        <version>${tenavu.errors.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.tenavu</groupId>
         <artifactId>tenavu-audit-connector</artifactId>
-        <version>${tenavu-audit.version}</version>
+        <version>${tenavu.audit.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.tenavu</groupId>
         <artifactId>tenavu-circuit-breaker-connector</artifactId>
-        <version>${tenavu-circuit-breaker.version}</version>
+        <version>${tenavu.circuit.breaker.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
     </dependencies>

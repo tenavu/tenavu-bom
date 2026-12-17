@@ -43,7 +43,7 @@ jobs:
           found = {
               "tenavu-bom": text("tenavu-bom/pom.xml", "m:version"),
               "tenavu-platform-bom": text("tenavu-platform-bom/pom.xml", "m:version"),
-              "tenavu-bom.version": text("tenavu-platform-bom/pom.xml", "m:properties/m:tenavu-bom.version"),
+              "tenavu.bom.version": text("tenavu-platform-bom/pom.xml", "m:properties/m:tenavu.bom.version"),
               "tenavu-app-parent's parent": text("tenavu-app-parent/pom.xml", "m:parent/m:version"),
               "tenavu-app-parent": text("tenavu-app-parent/pom.xml", "m:version"),
           }

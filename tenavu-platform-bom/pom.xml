@@ -31,50 +31,50 @@
 
   <properties>
     <!-- A literal, not project.version: an application inherits it. -->
-    <tenavu-bom.version>1.0.0</tenavu-bom.version><!-- x-release-please-version -->
+    <tenavu.bom.version>1.0.0</tenavu.bom.version><!-- x-release-please-version -->
     <munit.version>3.6.3</munit.version>
-    <mule-http-connector.version>1.11.3</mule-http-connector.version>
-    <mule-sockets-connector.version>1.2.7</mule-sockets-connector.version>
-    <mule-db-connector.version>1.16.0</mule-db-connector.version>
-    <mule-file-connector.version>1.5.5</mule-file-connector.version>
-    <mule-ftp-connector.version>2.0.4</mule-ftp-connector.version>
-    <mule-sftp-connector.version>2.7.1</mule-sftp-connector.version>
-    <mule-email-connector.version>1.8.0</mule-email-connector.version>
-    <mule-jms-connector.version>1.10.3</mule-jms-connector.version>
-    <mule-vm-connector.version>2.0.1</mule-vm-connector.version>
-    <mule-objectstore-connector.version>1.3.0</mule-objectstore-connector.version>
-    <mule-wsc-connector.version>2.1.4</mule-wsc-connector.version>
-    <anypoint-mq-connector.version>4.0.16</anypoint-mq-connector.version>
-    <mule-salesforce-connector.version>11.4.0</mule-salesforce-connector.version>
-    <mule-salesforce-composite-connector.version>3.0.0</mule-salesforce-composite-connector.version>
-    <mule4-salesforce-pubsub-connector.version>1.3.0</mule4-salesforce-pubsub-connector.version>
-    <mule-sap-connector.version>5.9.13</mule-sap-connector.version>
-    <mule-servicenow-connector.version>6.18.2</mule-servicenow-connector.version>
-    <mule-workday-connector.version>16.7.0</mule-workday-connector.version>
-    <mule-netsuite-connector.version>12.0.0</mule-netsuite-connector.version>
-    <mule-kafka-connector.version>4.13.1</mule-kafka-connector.version>
-    <mule-ibm-mq-connector.version>1.8.3</mule-ibm-mq-connector.version>
-    <mule-amqp-connector.version>1.9.0</mule-amqp-connector.version>
-    <mule-amazon-s3-connector.version>8.0.2</mule-amazon-s3-connector.version>
-    <mule-amazon-sqs-connector.version>5.12.5</mule-amazon-sqs-connector.version>
-    <mule-amazon-sns-connector.version>4.8.1</mule-amazon-sns-connector.version>
-    <mule-azure-service-bus-connector.version>3.6.1</mule-azure-service-bus-connector.version>
-    <mule-mongodb-connector.version>6.3.12</mule-mongodb-connector.version>
-    <mule-redis-connector.version>5.6.0</mule-redis-connector.version>
-    <mule-sharepoint-connector.version>3.8.2</mule-sharepoint-connector.version>
-    <mule-ldap-connector.version>3.6.1</mule-ldap-connector.version>
-    <mule-apikit-module.version>1.13.7</mule-apikit-module.version>
-    <mule-validation-module.version>2.0.9</mule-validation-module.version>
-    <mule-json-module.version>2.5.5</mule-json-module.version>
-    <mule-xml-module.version>1.4.3</mule-xml-module.version>
-    <mule-java-module.version>2.0.4</mule-java-module.version>
-    <mule-scripting-module.version>2.1.1</mule-scripting-module.version>
-    <mule-compression-module.version>2.2.7</mule-compression-module.version>
-    <mule-aggregators-module.version>1.1.4</mule-aggregators-module.version>
-    <mule-oauth-module.version>1.1.27</mule-oauth-module.version>
-    <mule-tracing-module.version>1.2.1</mule-tracing-module.version>
-    <mule-secure-configuration-property-module.version>1.3.0</mule-secure-configuration-property-module.version>
-    <mule-cryptography-module.version>2.1.2</mule-cryptography-module.version>
+    <mule.http.connector.version>1.11.3</mule.http.connector.version>
+    <mule.sockets.connector.version>1.2.7</mule.sockets.connector.version>
+    <mule.db.connector.version>1.16.0</mule.db.connector.version>
+    <mule.file.connector.version>1.5.5</mule.file.connector.version>
+    <mule.ftp.connector.version>2.0.4</mule.ftp.connector.version>
+    <mule.sftp.connector.version>2.7.1</mule.sftp.connector.version>
+    <mule.email.connector.version>1.8.0</mule.email.connector.version>
+    <mule.jms.connector.version>1.10.3</mule.jms.connector.version>
+    <mule.vm.connector.version>2.0.1</mule.vm.connector.version>
+    <mule.objectstore.connector.version>1.3.0</mule.objectstore.connector.version>
+    <mule.wsc.connector.version>2.1.4</mule.wsc.connector.version>
+    <anypoint.mq.connector.version>4.0.16</anypoint.mq.connector.version>
+    <mule.salesforce.connector.version>11.4.0</mule.salesforce.connector.version>
+    <mule.salesforce.composite.connector.version>3.0.0</mule.salesforce.composite.connector.version>
+    <mule4.salesforce.pubsub.connector.version>1.3.0</mule4.salesforce.pubsub.connector.version>
+    <mule.sap.connector.version>5.9.13</mule.sap.connector.version>
+    <mule.servicenow.connector.version>6.18.2</mule.servicenow.connector.version>
+    <mule.workday.connector.version>16.7.0</mule.workday.connector.version>
+    <mule.netsuite.connector.version>12.0.0</mule.netsuite.connector.version>
+    <mule.kafka.connector.version>4.13.1</mule.kafka.connector.version>
+    <mule.ibm.mq.connector.version>1.8.3</mule.ibm.mq.connector.version>
+    <mule.amqp.connector.version>1.9.0</mule.amqp.connector.version>
+    <mule.amazon.s3.connector.version>8.0.2</mule.amazon.s3.connector.version>
+    <mule.amazon.sqs.connector.version>5.12.5</mule.amazon.sqs.connector.version>
+    <mule.amazon.sns.connector.version>4.8.1</mule.amazon.sns.connector.version>
+    <mule.azure.service.bus.connector.version>3.6.1</mule.azure.service.bus.connector.version>
+    <mule.mongodb.connector.version>6.3.12</mule.mongodb.connector.version>
+    <mule.redis.connector.version>5.6.0</mule.redis.connector.version>
+    <mule.sharepoint.connector.version>3.8.2</mule.sharepoint.connector.version>
+    <mule.ldap.connector.version>3.6.1</mule.ldap.connector.version>
+    <mule.apikit.module.version>1.13.7</mule.apikit.module.version>
+    <mule.validation.module.version>2.0.9</mule.validation.module.version>
+    <mule.json.module.version>2.5.5</mule.json.module.version>
+    <mule.xml.module.version>1.4.3</mule.xml.module.version>
+    <mule.java.module.version>2.0.4</mule.java.module.version>
+    <mule.scripting.module.version>2.1.1</mule.scripting.module.version>
+    <mule.compression.module.version>2.2.7</mule.compression.module.version>
+    <mule.aggregators.module.version>1.1.4</mule.aggregators.module.version>
+    <mule.oauth.module.version>1.1.27</mule.oauth.module.version>
+    <mule.tracing.module.version>1.2.1</mule.tracing.module.version>
+    <mule.secure.configuration.property.module.version>1.3.0</mule.secure.configuration.property.module.version>
+    <mule.cryptography.module.version>2.1.2</mule.cryptography.module.version>
   </properties>
 
   <!-- Here, not in the application parent: the versions above are looked up in them (Dependabot too), and the
@@ -96,7 +96,7 @@
       <dependency>
         <groupId>com.tenavu</groupId>
         <artifactId>tenavu-bom</artifactId>
-        <version>${tenavu-bom.version}</version>
+        <version>${tenavu.bom.version}</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -104,255 +104,255 @@
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-http-connector</artifactId>
-        <version>${mule-http-connector.version}</version>
+        <version>${mule.http.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-sockets-connector</artifactId>
-        <version>${mule-sockets-connector.version}</version>
+        <version>${mule.sockets.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-db-connector</artifactId>
-        <version>${mule-db-connector.version}</version>
+        <version>${mule.db.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-file-connector</artifactId>
-        <version>${mule-file-connector.version}</version>
+        <version>${mule.file.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-ftp-connector</artifactId>
-        <version>${mule-ftp-connector.version}</version>
+        <version>${mule.ftp.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-sftp-connector</artifactId>
-        <version>${mule-sftp-connector.version}</version>
+        <version>${mule.sftp.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-email-connector</artifactId>
-        <version>${mule-email-connector.version}</version>
+        <version>${mule.email.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-jms-connector</artifactId>
-        <version>${mule-jms-connector.version}</version>
+        <version>${mule.jms.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-vm-connector</artifactId>
-        <version>${mule-vm-connector.version}</version>
+        <version>${mule.vm.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-objectstore-connector</artifactId>
-        <version>${mule-objectstore-connector.version}</version>
+        <version>${mule.objectstore.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.connectors</groupId>
         <artifactId>mule-wsc-connector</artifactId>
-        <version>${mule-wsc-connector.version}</version>
+        <version>${mule.wsc.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <!-- Connectors that may need an EE runtime or licence to run -->
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>anypoint-mq-connector</artifactId>
-        <version>${anypoint-mq-connector.version}</version>
+        <version>${anypoint.mq.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-salesforce-connector</artifactId>
-        <version>${mule-salesforce-connector.version}</version>
+        <version>${mule.salesforce.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-salesforce-composite-connector</artifactId>
-        <version>${mule-salesforce-composite-connector.version}</version>
+        <version>${mule.salesforce.composite.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule4-salesforce-pubsub-connector</artifactId>
-        <version>${mule4-salesforce-pubsub-connector.version}</version>
+        <version>${mule4.salesforce.pubsub.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-sap-connector</artifactId>
-        <version>${mule-sap-connector.version}</version>
+        <version>${mule.sap.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-servicenow-connector</artifactId>
-        <version>${mule-servicenow-connector.version}</version>
+        <version>${mule.servicenow.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-workday-connector</artifactId>
-        <version>${mule-workday-connector.version}</version>
+        <version>${mule.workday.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-netsuite-connector</artifactId>
-        <version>${mule-netsuite-connector.version}</version>
+        <version>${mule.netsuite.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-kafka-connector</artifactId>
-        <version>${mule-kafka-connector.version}</version>
+        <version>${mule.kafka.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-ibm-mq-connector</artifactId>
-        <version>${mule-ibm-mq-connector.version}</version>
+        <version>${mule.ibm.mq.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-amqp-connector</artifactId>
-        <version>${mule-amqp-connector.version}</version>
+        <version>${mule.amqp.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-amazon-s3-connector</artifactId>
-        <version>${mule-amazon-s3-connector.version}</version>
+        <version>${mule.amazon.s3.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-amazon-sqs-connector</artifactId>
-        <version>${mule-amazon-sqs-connector.version}</version>
+        <version>${mule.amazon.sqs.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-amazon-sns-connector</artifactId>
-        <version>${mule-amazon-sns-connector.version}</version>
+        <version>${mule.amazon.sns.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-azure-service-bus-connector</artifactId>
-        <version>${mule-azure-service-bus-connector.version}</version>
+        <version>${mule.azure.service.bus.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-mongodb-connector</artifactId>
-        <version>${mule-mongodb-connector.version}</version>
+        <version>${mule.mongodb.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-redis-connector</artifactId>
-        <version>${mule-redis-connector.version}</version>
+        <version>${mule.redis.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-sharepoint-connector</artifactId>
-        <version>${mule-sharepoint-connector.version}</version>
+        <version>${mule.sharepoint.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.connectors</groupId>
         <artifactId>mule-ldap-connector</artifactId>
-        <version>${mule-ldap-connector.version}</version>
+        <version>${mule.ldap.connector.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <!-- Modules -->
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-apikit-module</artifactId>
-        <version>${mule-apikit-module.version}</version>
+        <version>${mule.apikit.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-validation-module</artifactId>
-        <version>${mule-validation-module.version}</version>
+        <version>${mule.validation.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-json-module</artifactId>
-        <version>${mule-json-module.version}</version>
+        <version>${mule.json.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-xml-module</artifactId>
-        <version>${mule-xml-module.version}</version>
+        <version>${mule.xml.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.module</groupId>
         <artifactId>mule-java-module</artifactId>
-        <version>${mule-java-module.version}</version>
+        <version>${mule.java.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-scripting-module</artifactId>
-        <version>${mule-scripting-module.version}</version>
+        <version>${mule.scripting.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-compression-module</artifactId>
-        <version>${mule-compression-module.version}</version>
+        <version>${mule.compression.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-aggregators-module</artifactId>
-        <version>${mule-aggregators-module.version}</version>
+        <version>${mule.aggregators.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-oauth-module</artifactId>
-        <version>${mule-oauth-module.version}</version>
+        <version>${mule.oauth.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>org.mule.modules</groupId>
         <artifactId>mule-tracing-module</artifactId>
-        <version>${mule-tracing-module.version}</version>
+        <version>${mule.tracing.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.modules</groupId>
         <artifactId>mule-secure-configuration-property-module</artifactId>
-        <version>${mule-secure-configuration-property-module.version}</version>
+        <version>${mule.secure.configuration.property.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <dependency>
         <groupId>com.mulesoft.modules</groupId>
         <artifactId>mule-cryptography-module</artifactId>
-        <version>${mule-cryptography-module.version}</version>
+        <version>${mule.cryptography.module.version}</version>
         <classifier>mule-plugin</classifier>
       </dependency>
       <!-- MUnit -->
