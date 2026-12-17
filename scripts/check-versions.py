@@ -6,6 +6,7 @@ It asks for the first byte of each managed artifact's POM and downloads no JAR.
 import concurrent.futures
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -46,13 +47,17 @@ def find(coordinates):
     errors = []
     for repository in REPOSITORIES:
         request = urllib.request.Request(f"{repository}/{path}", headers={"Range": "bytes=0-0"})
-        for _ in range(3):
+        for attempt in range(5):
             try:
                 with urllib.request.urlopen(request, timeout=30):
                     return coordinates, None
             except urllib.error.HTTPError as error:
                 errors.append(f"{repository} {error.code}")
-                break
+                # Maven Central answers 429 when many checks run at once, and a 5xx now and then: wait and ask
+                # again. Any other status (a 404 is the real answer) is final.
+                if error.code != 429 and error.code < 500:
+                    break
+                time.sleep(2**attempt)
             except OSError as error:
                 errors.append(f"{repository} {error}")
     return coordinates, "; ".join(errors)
